@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1686","should select an option from the dropdown","","Fri Aug 15 14:16:01 BRT 2025","passed","Fri Aug 15 14:16:03 BRT 2025","","Forms Functionality Tests","",""
+"","11860","should successfully login with valid credentials and handle success popup","","Fri Aug 15 14:15:21 BRT 2025","passed","Fri Aug 15 14:15:33 BRT 2025","","Login Functionality - POM Test","",""
+"","2160","should trigger an action when clicking the Active button","","Fri Aug 15 14:16:03 BRT 2025","passed","Fri Aug 15 14:16:05 BRT 2025","","Forms Functionality Tests","",""
+"","1685","should toggle the switch and update its status","","Fri Aug 15 14:15:59 BRT 2025","passed","Fri Aug 15 14:16:01 BRT 2025","","Forms Functionality Tests","",""
+"","1741","should allow text input and display it correctly","","Fri Aug 15 14:15:57 BRT 2025","passed","Fri Aug 15 14:15:59 BRT 2025","","Forms Functionality Tests","",""
